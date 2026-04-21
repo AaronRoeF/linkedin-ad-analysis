@@ -58,7 +58,7 @@ For each lens: answer the key questions, calibrate against the benchmarks, and s
 |---|---|---|
 | Blended CPL | $400-800 | >$1,500 |
 | Best single-campaign CPL | $200-400 | >$800 |
-| Lead form completion rate | 10-15% | <5% |
+| Lead form completion rate | 8-15% | <3% |
 | Zero-lead campaign spend | <10% of total | >25% of total |
 | Incentive lift | 15-25% improvement | <5% or 0% lift |
 
@@ -80,7 +80,7 @@ For each lens: answer the key questions, calibrate against the benchmarks, and s
 **Benchmarks:**
 | Metric | B2B Enterprise Benchmark | Notable |
 |---|---|---|
-| Thought leadership CTR | 0.4-0.6% (B2B average) | >2% is genuinely strong |
+| Thought leadership CTR | 0.4-0.8% (B2B average) | >2% is genuinely strong |
 | Conversion ad CTR | 0.8-1.2% (B2B lead gen) | <0.5% is structural failure |
 | TL-to-Conversion CTR ratio | 1.5-3x drop is normal | >5x drop = category maturity gap |
 
@@ -141,7 +141,7 @@ For each lens: answer the key questions, calibrate against the benchmarks, and s
 | Metric | Functional | Broken |
 |---|---|---|
 | Click-to-form-start | >15% | <5% |
-| Form-start-to-completion | >50% | <30% |
+| Form-start-to-completion | >50% | <25% |
 | InMail open rate | 35-50% | <25% |
 | InMail reply/conversion rate | 3-8% | <1% |
 | Demo request CTR | 0.8-1.5% | <0.4% |
